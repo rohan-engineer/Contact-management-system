@@ -141,7 +141,7 @@ The schema has been designed following **Third Normal Form (3NF)**:
 
 ## 🔍 Developed SQL Queries
 
-All queries are located in [`sql/03_queries.sql`](file:///c:/Users/theju/OneDrive/Desktop/Contact%20management%20system/sql/03_queries.sql). Below is a summary of the key queries:
+All queries are located in [`sql/03_queries.sql`](sql/03_queries.sql). Below is a summary of the key queries:
 
 ### 1. Address Book Directory with Primary Phone & Email
 Retrieves contacts with their designated primary phone number and email address using `LEFT JOIN`:
@@ -306,9 +306,8 @@ Features of the Web UI:
 
 ## 🌐 Cross-Platform Compatibility
 
-The SQL written in [`sql/01_schema.sql`](file:///c:/Users/theju/OneDrive/Desktop/Contact%20management%20system/sql/01_schema.sql), [`sql/02_seed_data.sql`](file:///c:/Users/theju/OneDrive/Desktop/Contact%20management%20system/sql/02_seed_data.sql), and [`sql/03_queries.sql`](file:///c:/Users/theju/OneDrive/Desktop/Contact%20management%20system/sql/03_queries.sql) adheres to standard ANSI SQL:
+The SQL written in [`sql/01_schema.sql`](sql/01_schema.sql), [`sql/02_seed_data.sql`](sql/02_seed_data.sql), and [`sql/03_queries.sql`](sql/03_queries.sql) adheres to standard ANSI SQL:
 - **SQLite**: Works out-of-the-box (uses native `node:sqlite` or any SQLite CLI / DB Browser for SQLite).
 - **MySQL / MariaDB**: Compatible. Replace `AUTOINCREMENT` with `AUTO_INCREMENT`.
 - **PostgreSQL**: Compatible. Replace `INTEGER PRIMARY KEY AUTOINCREMENT` with `SERIAL PRIMARY KEY` or `GENERATED ALWAYS AS IDENTITY`. Replace `GROUP_CONCAT` with `STRING_AGG(..., ', ')`.
-#   C o n t a c t - m a n a g e m e n t - s y s t e m  
- 
+#

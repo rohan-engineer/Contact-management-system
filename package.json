@@ -1,0 +1,21 @@
+{
+  "name": "contact-management-database-sql",
+  "version": "1.0.0",
+  "description": "Relational Database Design (Users, Contacts, Phones, Emails, Groups) and Developed SQL Queries",
+  "main": "src/runner.js",
+  "scripts": {
+    "start": "node src/web_server.js",
+    "query": "node src/runner.js",
+    "test": "node src/runner.js"
+  },
+  "keywords": [
+    "sql",
+    "relational-database",
+    "sqlite",
+    "database-design",
+    "normalization",
+    "contact-management"
+  ],
+  "author": "",
+  "license": "MIT"
+}
