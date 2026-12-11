@@ -2,6 +2,12 @@
 
 A comprehensive relational database design and SQL project modeling a multi-user Contact Management System (Address Book / CRM). It models relationships across **users**, **contacts**, **phone numbers**, **email addresses**, **physical addresses**, and **contact groups**, accompanied by a suite of analytical and operational SQL queries.
 
+### Quick Highlights
+- **Strict 3NF Relational Schema:** 7 normalized tables (`users`, `contacts`, `phone_numbers`, `email_addresses`, `addresses`, `groups`, `contact_group_members`) with cascading FKs and composite B-Tree indexes.
+- **Account-Scoped Duplicate Review Engine (`duplicate_review.py`):** Deterministic candidate ranking across shared phone numbers, emails, and normalized names (`5/5` passing regression tests in `test_duplicate_review.py`).
+- **10 Analytical SQL Queries & Web Runner:** Reproducible SQLite seeding + Node.js web inspector.
+
+
 ---
 
 ## 📋 Table of Contents
